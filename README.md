@@ -66,3 +66,7 @@ On the grid $J=0.05,0.10,\dots,1.50$, $\Delta_8-\tfrac14$ and $\Delta_{10}-\tfra
 Sector sizes for the asked clusters (one hole, $N-1$ electrons): at $M=\tfrac12$, $N\binom{N-1}{N/2}$ states, that is 437 580 ($N=18$) and 1 847 560 ($N=20$), or $\binom{N-1}{N/2}$ = 24 310 and 92 378 per momentum. With total spin $S$ resolved (physical model only) a fixed-momentum block has $\binom{N-1}{N/2-1+S+1/2}-\binom{N-1}{N/2+S+1/2}$ states, at most 7 072 ($N=18$, $S=\tfrac32$) and 25 194 ($N=20$, $S=\tfrac32$).
 
 See `log.md` for what was tried.
+
+## License
+
+The author’s original code, text, data and agent trajectories in this revision are licensed under [MIT + No Capture v1.1 (MITNC-1.1)](LICENSE). Third-party materials retain their own terms. Earlier grants and Physics Commons submission terms remain unchanged.
